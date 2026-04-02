@@ -1,0 +1,12 @@
+```text
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files (GitHub için çok büyük olabilir)
+*.csv
+*.pt
+
+# Virtual Environments
+venv/
+.env
